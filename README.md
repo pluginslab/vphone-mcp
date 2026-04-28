@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/pluginslab-vphone-mcp-badge.png)](https://mseep.ai/app/pluginslab-vphone-mcp)
+
 # vphone-mcp
 
 MCP server for programmatic control of [vphone-cli](https://github.com/Lakr233/vphone-cli) iOS VMs. Enables AI-driven E2E testing by exposing the VM's display, touch input, and navigation as MCP tools.
